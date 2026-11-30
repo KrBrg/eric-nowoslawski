@@ -579,3 +579,26 @@ Spoken (talk, auto-captions):
 398. “he paints these beautiful GTM Mona Lisas and I print them out of a spam cannon” — https://www.youtube.com/watch?v=46HlNSvy5zg
 399. “Reducing risk never works on cold traffic. Just completely get it out of your mind.” — https://www.youtube.com/watch?v=46HlNSvy5zg
 400. “I think the model doesn't matter at all.” — https://www.youtube.com/watch?v=46HlNSvy5zg
+
+
+## Incremental 2026-11-30 (X 2026-11-23→2026-11-29; model bake-off video d3V-yys0aK8)
+
+Short posts:
+401. “Commercial paving has no cold traffic offer. Nobody needs a parking lot until they need one. / So fix the list, not the offer.” — https://x.com/ENowoslawski/status/2124941235475419588
+402. “One of the first things AI will suggest is "don't go for the meeting, offer some information first." No. We go for the meeting.” — https://x.com/ENowoslawski/status/2125643225125843253
+403. “I wish I could go back in my agency and tell people to stop sending emails at these times.” / “I wouldn't shut down Monday or Friday altogether. Just those windows.” — https://x.com/ENowoslawski/status/2125303492554133508
+404. “You can copy these but I would urge you to see them as a starting place and not the last cold email you ever have to write.” — https://x.com/ENowoslawski/status/2125289474875707864
+405. “Protein sources and their aura. I’ll take no further questions” — https://x.com/ENowoslawski/status/2125940398832910838
+406. “Congrats to anyone below $150. I bought a ton on Friday. So glad I don’t need to explain a blunder to my wife” — https://x.com/ENowoslawski/status/2124872834543763818
+
+Replies:
+407. “Just keep testing and don’t listen to the peanut gallery” — https://x.com/ENowoslawski/status/2126335207452094549
+408. “Roast us publicly or in DMs and I can tell you what our plan is to fix things” — https://x.com/ENowoslawski/status/2126782884237165004
+409. “I’m toying around with an idea of starting a newsletter intended to not be read. It’s supposed to be read by someone’s AI agent” — https://x.com/ENowoslawski/status/2126849854034882947
+410. “you can buy .com, .co, and .pro, and it's going to be fine.” — https://x.com/ENowoslawski/status/2126368423420842002
+411. “But why not just have claude/codex build for you?” — https://x.com/ENowoslawski/status/2125256531029467456
+
+Spoken (solo video, auto-captions):
+412. “whenever you criticize somebody's brand, they really don't like that.” — https://www.youtube.com/watch?v=d3V-yys0aK8
+413. “Fable is definitely the best strategist. But of course, you don't actually need it to be the workhorse.” — https://www.youtube.com/watch?v=d3V-yys0aK8
+414. “I don't want to just be a fan of Fable just for the sake of being a fan of Fable.” — https://www.youtube.com/watch?v=d3V-yys0aK8
