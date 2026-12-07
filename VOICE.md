@@ -602,3 +602,24 @@ Spoken (solo video, auto-captions):
 412. “whenever you criticize somebody's brand, they really don't like that.” — https://www.youtube.com/watch?v=d3V-yys0aK8
 413. “Fable is definitely the best strategist. But of course, you don't actually need it to be the workhorse.” — https://www.youtube.com/watch?v=d3V-yys0aK8
 414. “I don't want to just be a fan of Fable just for the sake of being a fan of Fable.” — https://www.youtube.com/watch?v=d3V-yys0aK8
+
+
+## Incremental 2026-12-07 (X 2026-11-30→2026-12-07; Sculpt list-building talk x2sm0KnvIG4; Whop trends video Jc5tY-kW3wU)
+
+Short posts and replies:
+415. “It's always "Eric, how many positive responses did you get?" and never "Are you staying positive, Eric?"” — https://x.com/ENowoslawski/status/2129219074026557903
+416. “I’ll just say it. Company revenue data points are one of the worst data points to base your lead scoring on and I can’t understand why people want it so badly.” — https://x.com/ENowoslawski/status/2128610610178830802
+417. “The biggest thing is you don't want to keep following up and just saying, "Hey, you said yes to my email. You should book a meeting with me."” — https://x.com/ENowoslawski/status/2128520094074474923
+418. “Time for another post where I'm going to say that I was wrong about something.” — https://x.com/ENowoslawski/status/2128837163496137005
+419. “Same inboxes same list. I changed it to "I’ll book two meetings on your calendar free to show you it works" / Rips.” — https://x.com/ENowoslawski/status/2128288896697999593
+420. “I don’t know. And I think about all the times I was missing that little edge all the time and it actually haunts me that there is some tweak to messaging I could be missing that unlocks a campaign.” — https://x.com/ENowoslawski/status/2128288896697999593
+421. “I don't think it's signals or volume. It's both” — https://x.com/ENowoslawski/status/2128477666726584515
+422. “Rule at our company: never trust a list someone says is validated. Even "double verified." Revalidate” — https://x.com/ENowoslawski/status/2127779880938975504
+423. “I hope to never turn into a guru and keep printing for real so I can open source everything I learn and you just use it in your @clay account.” — https://x.com/ENowoslawski/status/2127803807287378203
+424. “I thought we were dead?” — https://x.com/ENowoslawski/status/2128870738732122460
+425. “Once it's 10/10, let it rip” — https://x.com/ENowoslawski/status/2128927835175751689
+
+Spoken (auto-captions; wording approximate):
+426. “because AI is so cheap now to clean up all of this data, you'll just be able to clean it up after.” — https://www.youtube.com/watch?v=x2sm0KnvIG4
+427. “the US Army doesn't actually pay in cash. They actually pay in skydiving.” — https://www.youtube.com/watch?v=x2sm0KnvIG4
+428. “You want to pick something that you actually know about.” — https://www.youtube.com/watch?v=Jc5tY-kW3wU
