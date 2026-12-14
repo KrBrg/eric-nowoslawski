@@ -623,3 +623,25 @@ Spoken (auto-captions; wording approximate):
 426. “because AI is so cheap now to clean up all of this data, you'll just be able to clean it up after.” — https://www.youtube.com/watch?v=x2sm0KnvIG4
 427. “the US Army doesn't actually pay in cash. They actually pay in skydiving.” — https://www.youtube.com/watch?v=x2sm0KnvIG4
 428. “You want to pick something that you actually know about.” — https://www.youtube.com/watch?v=Jc5tY-kW3wU
+
+
+## Incremental 2026-12-14 (X 2026-12-07→2026-12-13; YT 5at_bhVjq6Q and b7rExEE-PxA)
+
+Short posts and replies:
+429. “No cold email is going to make someone think "I wasn't doing a corporate retreat this year, but after this email I absolutely am."” — https://x.com/ENowoslawski/status/2132113411148300476
+430. “Boring signals are indeed dead. Custom research crushes.” — https://x.com/ENowoslawski/status/2130301579983020469
+431. “You say signals are dead because you use the same ones as everyone else.” — https://x.com/ENowoslawski/status/2131811501887402386
+432. “"We have a better training system than yours" reads as "you're bad at your job." Nobody replies "yes, replace me."” — https://x.com/ENowoslawski/status/2131751009009471630
+433. “If anyone knows any companies that sell signs, I have CrAcKeD the code. 1 positive for every 100 sends.” — https://x.com/ENowoslawski/status/2130648662518693947
+434. “I kept the bounce rate in the screenshot to rage bait you all.” — https://x.com/ENowoslawski/status/2130648662518693947
+435. “The U.S. Army has GTM Engineering problems just like other companies. But they don't pay in cash, they pay with memories.” — https://x.com/ENowoslawski/status/2130701631209582968
+436. “hide your kids, hide your wife, my email is finding you well” — https://x.com/ENowoslawski/status/2131391660475265455
+437. “You might not see the value now but that’s our fault and we will fix it.” — https://x.com/ENowoslawski/status/2131889645613183391
+438. “The Claygent does the cheap work and Exa catches the hard ones.” — https://x.com/ENowoslawski/status/2131041249226363045
+439. “2 Corinthians 5:20 is really the only sale that matters” — https://x.com/ENowoslawski/status/2132132923876708772
+
+Spoken (solo video, auto-captions; wording approximate):
+440. “Your offer is the most important thing about your messaging.” — https://www.youtube.com/watch?v=5at_bhVjq6Q
+441. “Bar none you have an offer problem” — https://www.youtube.com/watch?v=5at_bhVjq6Q
+442. “We should never use the seniority filter.” — https://www.youtube.com/watch?v=b7rExEE-PxA
+443. “this whole AI generated email is just basically a waste” — https://www.youtube.com/watch?v=b7rExEE-PxA
